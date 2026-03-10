@@ -1,0 +1,9 @@
+# Core packages to fetch and handle weather data
+python-dotenv>=1.2.2
+requests>=2.31.0
+
+# Optional packages for future data processing and analysis
+pandas>=2.2.2
+numpy>=1.26.4
+matplotlib>=3.8.4
+seaborn>=0.13.2
